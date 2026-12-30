@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ayushi Singh — Java Backend Developer</title>
+  <desc id="desc">Dark blue and violet developer banner with a distributed-system network motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1022"/><stop offset=".55" stop-color="#171339"/><stop offset="1" stop-color="#101f40"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b49bff"/><stop offset="1" stop-color="#65b8ff"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#8054e0" stop-opacity=".32"/><stop offset="1" stop-color="#8054e0" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a3b8fa" stroke-opacity=".075"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <ellipse cx="995" cy="140" rx="310" ry="260" fill="url(#halo)"/>
+    <path d="M0 316H1200" stroke="url(#accent)" stroke-width="4"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="54" y="54" width="6" height="27" rx="3" fill="#a78bfa"/>
+      <text x="75" y="75" fill="#b3c5ed" font-size="17" font-family="monospace" letter-spacing="2">SOFTWARE ENGINEERING · BACKEND</text>
+      <text x="52" y="153" font-size="64" font-weight="700" letter-spacing="1" fill="url(#accent)">AYUSHI SINGH</text>
+      <text x="56" y="194" font-size="24" fill="#e0e8ff">Building APIs, reliable systems and AI integrations.</text>
+      <g font-size="16" font-family="monospace" fill="#d3d9ff">
+        <rect x="56" y="228" width="78" height="34" rx="7" fill="#201e42" stroke="#6554ac"/><text x="76" y="250">JAVA</text>
+        <rect x="147" y="228" width="156" height="34" rx="7" fill="#201e42" stroke="#6554ac"/><text x="161" y="250">SPRING BOOT</text>
+        <rect x="316" y="228" width="216" height="34" rx="7" fill="#16233e" stroke="#4275b0"/><text x="331" y="250">DISTRIBUTED SYSTEMS</text>
+      </g>
+    </g>
+    <g stroke="#9b8cf3" stroke-width="1.5" fill="none" opacity=".8">
+      <path d="M752 85H810L882 160H945"/>
+      <path d="M748 240H810L882 160H945"/>
+      <path d="M945 160H1018L1090 80"/>
+      <path d="M945 160H1018L1090 240"/>
+      <path d="M1090 80V240" stroke-dasharray="5 7" opacity=".45"/>
+    </g>
+    <g fill="#1b2243" stroke="#aa9cff" stroke-width="1.6">
+      <rect x="716" y="62" width="62" height="46" rx="8"/>
+      <rect x="716" y="217" width="62" height="46" rx="8"/>
+      <rect x="910" y="128" width="70" height="64" rx="12" stroke="#8bbcf9"/>
+      <rect x="1060" y="57" width="60" height="46" rx="8"/>
+      <rect x="1060" y="217" width="60" height="46" rx="8"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-width="2" stroke="#c8d3ff">
+      <path d="M733 79H761M733 90H751M733 234H761M733 245H751"/>
+      <path d="M928 152H962M928 167H962M944 142V177"/>
+      <path d="M1076 72H1104M1076 83H1094M1076 232H1104M1076 243H1094"/>
+    </g>
+    <circle r="4.5" fill="#a78bfa" cx="0" cy="0"><animateMotion dur="4s" repeatCount="indefinite" path="M778 85H810L882 160H910"/></circle>
+    <circle r="4.5" fill="#60a5fa" cx="0" cy="0"><animateMotion dur="4s" begin="1s" repeatCount="indefinite" path="M778 240H810L882 160H910"/></circle>
+    <circle r="4.5" fill="#92d4ff" cx="0" cy="0"><animateMotion dur="3.5s" begin=".6s" repeatCount="indefinite" path="M980 160H1018L1060 80"/></circle>
+    <circle r="4.5" fill="#b9a1ff" cx="0" cy="0"><animateMotion dur="3.5s" begin="1.8s" repeatCount="indefinite" path="M980 160H1018L1060 240"/></circle>
+  </g>
+</svg>
